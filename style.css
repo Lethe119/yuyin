@@ -3,3 +3,4 @@
 header .brand img{width:47px;height:64px;object-fit:contain;object-position:center}
 
 .logo-symbol{display:block;flex:0 0 64px;width:64px;height:40px;background:url("logo-transparent.png") center -12px / 64px auto no-repeat}
+.hero-grid .cover{min-height:0;align-self:start}.hero-grid .cover>img{display:block;width:100%;height:auto;object-fit:contain}
